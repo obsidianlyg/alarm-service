@@ -20,7 +20,7 @@ from logger_module import LoggerManager
 filename = '/Users/zl/Documents/other/alarm/test.log'
 # 注意：这里使用钉钉或者企业微信的WebHook。
 baseUrl = 'https://oapi.dingtalk.com/robot/send?access_token='
-access_token = 'bb817f619760bd111a3bf141b3acb36b79c5b2f71f9bc7d512205f6fc138d6f6'
+access_token = ''
 # 再往下展示多少行
 show_line = 2
 # 前缀标志
