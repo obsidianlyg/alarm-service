@@ -1,0 +1,14 @@
+[Unit]
+Description=App Wanning Service
+After=network.target syslog.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=root
+TimeoutStartSec=0
+WorkingDirectory=/data/alarm
+ExecStart=/usr/bin/python3 /data/alarm/wanning.py 
+
+[Install]
+WantedBy=multi-user.target
